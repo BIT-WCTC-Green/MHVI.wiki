@@ -1,1 +1,1 @@
-Log In Page - https://www.lucidchart.com/documents/edit/3d16c1f5-c887-4465-9ac0-a14697986e68/0
+Log In Page - [Log In ](https://www.lucidchart.com/documents/view/3d16c1f5-c887-4465-9ac0-a14697986e68/0)
